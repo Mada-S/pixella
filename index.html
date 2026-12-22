@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<head lang="ro">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Șomlea Mădălina-Alexia">
+    <meta name="description" content="Site-ul unei companii IT">
+    <meta name="keywords" content="Companie IT">
+    <title>Pixella</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: rgb(219, 213, 255);
+            color: purple;
+        }
+
+        h2 {
+            background-color: rgb(234, 165, 255);
+            padding: 5px;
+            margin: 15px;
+            border-bottom: 5px solid rgb(141, 42, 119);
+            border-left: 5px solid rgb(141, 42, 119);
+        }
+
+        .navbar {
+            background-color: purple;
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+        #prezentare .row {
+            background-color: aliceblue;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid purple;
+        }
+
+        #prezentare img {
+            border-radius: 10px;
+        }
+
+        .card {
+            border: 2px solid purple;
+        }
+
+        .card img {
+            border-radius: 10px;
+            height: 230px;
+        }
+
+        #carouselExampleFade img {
+            object-fit: cover;
+            width: 100%;
+            height: 900px;
+            
+        }
+
+        #servicii .card {
+            margin: 20px;
+        }
+
+        .box {
+            color: purple;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: rgb(239, 236, 255);
+        }
+
+        #proiecte .row {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid purple;
+            margin-bottom: 15px;
+        }
+
+        #proiecte h3 {
+            margin-left: 5px;
+        }
+
+        #proiecte img {
+            object-fit: contain;
+            margin-top: 10px;
+        }
+
+        #proiecte li {
+            color: purple;
+        }
+
+        #clienti .row {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid purple;
+            margin-bottom: 15px;
+        }
+
+        #clienti img {
+            height: 150px;
+        }
+
+        #clienti span {
+            color:plum;
+        }
+
+        footer p {
+            color: purple;
+            text-align: center;
+        }
+
+        footer .navbar-brand {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="pixelated-alien.png" alt="Logo Pixella" width="25" height="30" class="d-inline-block align-text-top">
+                Pixella
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#prezentare">Despre noi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicii">Servicii</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proiecte">Proiecte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#clienti">Ce spun clienții</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <header id="acasa">
+
+        <div id="carouselExampleFade" class="carousel slide carousel-fade">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img2/code3.jpg" class="d-block w-100" alt="O persoană care lucrează la un cod. ">
+                </div>
+                <div class="carousel-item">
+                    <img src="img2/flatlay.jpg" class="d-block w-100"
+                        alt="Vedere de deasupra a unei mese pline cu laptopuri la care lucreză oameni.">
+                </div>
+                <div class="carousel-item">
+                    <img src="img2/team-work.jpg" class="d-block w-100"
+                        alt="Mai multe persoane la o masă discută un proiect.">
+                </div>
+                <div class="carousel-item">
+                    <img src="img2/code6.jpg" class="d-block w-100"
+                        alt="Două femei discută despre un cod de pe laptop.">
+                </div>
+                <div class="carousel-item">
+                    <img src="img2/we-learn-code.jpg" class="d-block w-100"
+                        alt="O femeie care lucrează pe laptop. Lângă ea sunt cărți despre programare. ">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+    </header>
+
+    <section id="prezentare">
+        <h2 class="container">Cine suntem?</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-6 col-sm-12">
+                    <p>Pixella este o companie de dezvoltare software aflată în Cluj-Napoca, România. De la înființarea
+                        acesteia în 2021 am realizat multiple aplicații web și mobile, dar și site-uri pentru multiple
+                        startup-uri și companii. </p>
+                    <p>Munca noastră nu se încheie odată ce produsul este realizat, ci oferim și mentenanță pentru a
+                        asigura un confort cât mai mare clienților noștri. </p>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <img src="img2/achievement-agreement-arms.jpg" class="img-fluid"
+                        alt="O echipă care lucrează la un proiect. ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicii">
+        <h2 class="container">Servicii</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <img src="img2/code-820275_1920.jpg" class="img-fluid" alt="Cod pe un calculator. ">
+                            <div class="box">
+                                <h3 class="card-title">Web și mobil</h3>
+                                <p class="card-text">Realizăm aplicații web și mobile, cât și site-uri de cea mai bună
+                                    calitate. </p>
+                                <a href="index.html" class="btn btn-primary">Mai multe informații</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <img src="img2/work1.jpg" class="img-fluid" alt="Persoane care dezbat o idee.">
+                            <div class="box">
+                                <h3 class="card-title">Design</h3>
+                                <p class="card-text">Asigurăm interfețe cât mai intuitive pentru aplicații și site-uri.
+                                </p>
+                                <a href="index.html" class="btn btn-primary">Mai multe informații</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <img src="img2/team-work3.jpg" class="img-fluid"
+                                alt="Cinci persoane care se uită mulțumiți pe un laptop. ">
+                            <div class="box">
+                                <h3 class="card-title">Suport <span class="badge text-bg-info">Ofertă specială</span>
+                                </h3>
+                                <p class="card-text">Protejăm site-uri și aplicații, având grijă ca totul să fie
+                                    actualizat. </p>
+                                <a href="index.html" class="btn btn-primary">Mai multe informații</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proiecte">
+        <h2 class="container">Proiecte anterioare</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="box">
+                        <h3>Aplicații web</h3>
+                        <ul class="list-group">
+                            <li class="list-group-item">Aplicație de management de proiecte</li>
+
+                        </ul>
+                    </div>
+
+                    <div class="box">
+                        <h3>Aplicații mobile</h3>
+                        <ul class="list-group">
+                            <li class="list-group-item">Aplicație de gestionare a bugetului</li>
+                            <li class="list-group-item">Aplicație de organizare a activităților zilnice</li>
+                            <li class="list-group-item">Aplicație de management de proiecte</li>
+
+                        </ul>
+                    </div>
+
+                    <div class="box">
+                        <h3>Site-uri</h3>
+                        <ul class="list-group">
+                            <li class="list-group-item">Site pentru o firmă de organizare de evenimente</li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <img src="img2/capital3.jpg" class="img-fluid" alt="Un bărbat care scrie pe o tablă ablă.">
+                </div>
+            </div>
+
+
+    </section>
+
+    <section id="clienti">
+        <h2 class="container">Ce spun clienții</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="people/men/m (3).jpg" class="img-fluid" alt="Poza unui bărbat care zâmbește. ">
+                        <h3>Mihai Popa</h3>
+                        <span>Co-fondator PixelYou</span>
+                        <p>Am venit la Pixella cu o vagă idee de site, iar ei au reușit să o facă realitate. Colaborăm
+                            deja de 2 ani
+                            și nu cred că aș fi putut face o alegere mai bună. Sunt foarte mulțumit de munca lor.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="people/women/w (38).jpg" class="img-fluid"
+                            alt="Poza unei femei cu ochelari de soare și o pălărie în formă de rechin. ">
+                        <h3>Elena Eliade</h3>
+                        <span>Co-fondator Good4U</span>
+                        <p>De când se ocupă ei de mentenanța site-ului nu am avut nicio grijă. Orice problemă apare, ei
+                            acționează rapid. Cu siguranță voi lucra cu ei în continuare pe o perioadă lungă. </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="people/men/m (22).jpg" class="img-fluid" alt="Poza unui bărbat care zâmbește. ">
+                        <h3>Teodor Titu</h3>
+                        <span>Director la QuickSp33d</span>
+                        <p>Am rămas foarte mulțumit de munca realizată împreuna. Posibilitatea de a comunica direct cu
+                            echipa care
+                            se ocupă de proiect a făcut fiecare interacțiune ușoară și plăcută. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container">
+                <div class="row">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="pixelated-alien.png" alt="Logo Pixella" width="25" height="25"> Pixella
+                    </a>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <img src="telephone.png" alt="Număr de telefon. " width="25" height="25">
+                    <p>+40 712 345 678</p>
+                    <img src="mail.png" alt="Email." width="25" height="25">
+                    <p>contact@pixella.com</p>
+                </div>
+            </div>
+            </div>
+        </nav>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container">
+                <div class="d-flex justify-content-between">
+                    <a class="navbar-brand" href="https://www.instagram.com/" target="_blank">
+                        <img src="instagram.png" alt="Link pagină de Instagram." width="25" height="25">
+                    </a>
+                    <a class="navbar-brand" href="https://www.facebook.com/" target="_blank">
+                        <img src="facebook.png" alt="Link pagină de Facebook." width="25" height="25">
+                    </a>
+                    <a class="navbar-brand" href="https://x.com/" target="_blank">
+                        <img src="twitter.png" alt="Link pagină de X" width="25" height="25">
+                    </a>
+                </div>
+                <p>© 2021 – 2026 Pixella. Toate drepturile rezervate.</p>
+            </div>
+        </nav>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
